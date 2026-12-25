@@ -1,16 +1,32 @@
-# Hello Everyone!
-<p align="center"><a href="#"><img src="https://media.giphy.com/media/MeJgB3yMMwIaHmKD4z/source.gif" width="250" height="250" alt="source: GIPHY"/></a></p>
-
-I just heard that GitHub :octocat: released a new feature :tada: that let us customize :wrench: our profile in a README, so I just wanted to give it a go!
-
-If you want to do the same, [@M0nica](https://github.com/m0nica) details the process there: [:page_with_curl: dev.to](https://dev.to/m0nica/how-to-create-a-github-profile-readme-1paj)
-
-## Who am I <img src="https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half-caption/public/field_blog_entry_images/2018-07/who_am_i.jpeg?itok=r0dpnt0k" width="40" height="40" alt="source: GIPHY"/>
-
-
-I'm Dany, sometimes software engineer :computer:, sometimes hobbyist artist :art: but above all, I'm full-time professionnal procrastinator 🦥!
-
-For this reason, for the rest of my presentation, I'll...
-<p align="center">
-<a href="#"><img src="https://i.pinimg.com/564x/2a/e1/2e/2ae12e325d01fe36b22720e4752c009f.jpg" width="250" height="250" alt="source: Pinterest"/></a>
-</p>
+# Salut, moi c'est Dany 👋
+ 
+**Un Neuchâtelois perdu à Berne.** Entre le comptoir et le clavier : barman d'un côté, informaticien de l'autre.
+ 
+## En ce moment
+ 
+**[Dany's Lab](https://wyvernne.github.io/danys-lab/)** : mon carnet de bord, jusqu'à ce que Berne devienne chez moi. L'objectif : mille pas. Un article, c'est un pas, donc une chose que j'ai vraiment essayée, côté food, Berne ou tech.
+ 
+[Lire le blog](https://wyvernne.github.io/danys-lab/) · [Voir le code](https://github.com/WyvernNE/danys-lab)
+ 
+## Quelques projets
+ 
+| Projet | En bref |
+| --- | --- |
+| [danys-lab](https://github.com/WyvernNE/danys-lab) | Mon blog, avec Astro : français et anglais, recettes en Cooklang, tableau de bord |
+| [So-active_summerkarte](https://github.com/Crystal-Network/So-active_summerkarte) | Carte d'été d'un restaurant, en version web et en PDF |
+| [soactive_dashboard](https://github.com/WyvernNE/soactive_dashboard) | Page d'actualités d'un centre sportif : menu de la semaine, horaires, promotions |
+ 
+## Ce que je fais
+ 
+- **Tech** : des sites et de petits outils sur mesure. Bachelor en informatique, HE-Arc.
+- **Communauté et events** : réunir des gens autour d'un peu de sport et d'une bonne boisson, avec [Kinda sporty people](https://luma.com/Kindysportypeople-bern).
+- **Marketing** : visibilité et contenu pour des projets et des commerces.
+ 
+## On travaille ensemble ?
+ 
+Un lieu, un event ou un projet à faire connaître : [voici comment je collabore](https://wyvernne.github.io/danys-lab/collab/).
+ 
+---
+ 
+**+1.**
+ 
